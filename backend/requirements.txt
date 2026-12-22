@@ -1,5 +1,6 @@
-Flask
-Flask-CORS  # <-- NEW: This is essential for a separate frontend
+Django
+djangorestframework
+django-cors-headers
 tensorflow
 numpy
 Pillow

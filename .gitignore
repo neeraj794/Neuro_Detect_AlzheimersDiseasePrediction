@@ -1,9 +1,21 @@
-# Ignore the virtual environment
+# Ignore virtual environments
 Myenv/
+venv/
+.venv/
 __pycache__/
+*.py[cod]
+
+# Ignore Django SQLite database
+db.sqlite3
 
 # Ignore the large model file (it's too big for GitHub)
 *.keras
+
+# Ignore frontend dependencies, builds, and local env files
+node_modules/
+frontend/dist/
+frontend/.env
+frontend/.env.local
 
 # Ignore VS Code settings
 .vscode/
